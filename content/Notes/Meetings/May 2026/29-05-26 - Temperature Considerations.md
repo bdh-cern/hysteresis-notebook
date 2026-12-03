@@ -35,4 +35,5 @@ For the above, had some beam issues although I can't see if it was off:
 
 The magnets are cycling in these blank segments; the issue seems to be with the B-train itself. It makes a difference whether I get CycleSamples or SamplesFromTrigger:
 
-![[Pasted image 20260610164651.png]]![[Pasted image 20260611122939.png]]
+![[Pasted image 20260610164651.png]]
+

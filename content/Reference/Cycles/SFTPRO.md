@@ -1,28 +1,31 @@
 
-| Field                      | Value                                       |
-| -------------------------- | ------------------------------------------- |
-| Representative cycle name  | SFT_PRO_MTE_East_extraction_L4780_2026_V1   |
-| User                       | SFTPRO1                                     |
-| Total length (ms)          | 10800                                       |
-| Total length (BPs)         | 9                                           |
-| Time of first injection    | 200 ms                                      |
-| Times of other injections  | 1400 ms                                     |
-| Pre-injection range        | 0 - 200 ms (200 ms; 0.17 BPs)               |
-| Injection plateau range    | 200 - 1460 ms (1260 ms; 1.05 BPs)           |
-| Ramp range                 | 1460 - 4460 ms (3000 ms; 2.5 BPs)           |
-| Flat-top range             | 4460 - 9240 ms (4780 ms; 3.98 BPs)          |
-| Ramp-down range            | 9240 - 10800 ms (1560 ms; 1.3 BPs)          |
-| Debunching time            | 4860 ms                                     |
+| Field                      | Value                                      |
+| -------------------------- | ------------------------------------------ |
+| Representative cycle name  | SFT_PRO_MTE_East_extraction_L4780_2026_V1  |
+| User                       | SFTPRO1                                    |
+| Total length (ms)          | 10800                                      |
+| Total length (BPs)         | 9                                          |
+| Time of first injection    | 200 ms                                     |
+| Times of other injections  | 1400 ms                                    |
+| Pre-injection range        | 0 - 200 ms (200 ms; 0.17 BPs)              |
+| Injection plateau range    | 200 - 1460 ms (1260 ms; 1.05 BPs)          |
+| Ramp range                 | 1460 - 4460 ms (3000 ms; 2.5 BPs)          |
+| Flat-top range             | 4460 - 9240 ms (4780 ms; 3.98 BPs)         |
+| Ramp-down range            | 9240 - 10800 ms (1560 ms; 1.3 BPs)         |
+| Debunching time            | 4460 - 4500 ms (see note below)            |
 | Max dipole field           | 1.8022 T (programmed), 1.8162 T (measured) |
-| Max momentum               | 400 GeV/c                                   |
-| Max dipole current         | 4822.9 A                                    |
-| Max quadrupole current     | 1781.1 A (QF), 1776.1 A (QD)                |
-| Injected intensity         | 1.3E+13 - 2.3E+13 p                         |
-| Injection plateau momentum | 14 GeV/c                                    |
-| Crosses transition         | True                                        |
+| Max momentum               | 400 GeV/c                                  |
+| Max dipole current         | 4822.9 A                                   |
+| Max quadrupole current     | 1781.1 A (QF), 1776.1 A (QD)               |
+| Injected intensity         | 1.3E+13 - 2.3E+13 p                        |
+| Injection plateau momentum | 14 GeV/c                                   |
+| Crosses transition         | True                                       |
 
 ![[SFTPRO Cycle L4780 20260730.pdf]]
 
+# Note on Debunching
+
+The debunching is done by putting the 200MHz RF cavities in to counter-phase. This happens at about 4460ms. The RF is actually only turned off at 4860ms, however.
 # Beam Process Names
 
 - `SFT_PRO_MTE_East_extraction_L4780_2026_V1$EastExtraction_BP`

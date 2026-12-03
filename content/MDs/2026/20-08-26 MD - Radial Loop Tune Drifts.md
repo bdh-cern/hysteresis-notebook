@@ -70,6 +70,47 @@ On the synchro-loop, the orbit is clearly varies, although not by that much (+-0
 
 ![[Pasted image 20260902172337.png]]
 
+We can see that the compensator ramp doesn't cause much of a change to the orbit, even though the radial loop is off.
+
+![[Pasted image 20261102154311.png]]
+
+# Canonical Plots
+
+This plot was generated with the following parameters:
+
+```
+{
+"timezone": "Europe/Zurich",
+"start_time": "2026-08-20 20:25:00",
+"end_time": "2026-08-20 21:22:00",
+"timefmt": "%Y-%m-%d %H:%M:%S",
+"selectors": ["SPS.USER.MD5"],
+"beam_time_offset": 200,
+"reference_time_1": 4600,
+"reference_time_2": 5400,
+"tune_window_1": [4340, 4380],
+"tune_window_2": [5235, 5270],
+"uncomp_orbit_start": 4400,
+"uncomp_orbit_end": 4600,
+"comp_orbit_start": 5000,
+"comp_orbit_end": 5400,
+"h_limits": [0.25, 0.32],
+"v_limits": [0.220, 0.23],
+"sigma": 10,
+"padding_factor": 8,
+"invert_signal": false
+}
+```
+
+***Special note should be made for the compensated orbit.*** As discussed above, the compensated and uncompensated values where taken from two different values on the same FT using a trick with the incorporation rule. One can see that the 'compensated' orbit is drifting even before the bending current is really adjusted.  Therefore I think the orbit at the end of the FT is really just unstable no matter what.
+
+The orbit is probably better judged from the radial loop chart.
+
+By comparing to other MDs in this series (see [[Radial Loop Effects]]), in which the comp/uncomp orbits are more similar. one could argue that using the synchro-loop allows the orbit to drift further over the course of the flat-top.
+
+![[Pasted image 20261102151536.png]]
+
+![[Pasted image 20261102152444.png]]
 
 # Analysis
 

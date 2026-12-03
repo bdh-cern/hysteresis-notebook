@@ -49,3 +49,6 @@ However, we can't simply correct to the present value of SPSBEAM/B, as the [[B-t
 The offset doesn't change much over the months:
 
 ![[Pasted image 20260703161418.png]]
+
+--- 
+![[Pasted image 20261130161941.png|867]]
