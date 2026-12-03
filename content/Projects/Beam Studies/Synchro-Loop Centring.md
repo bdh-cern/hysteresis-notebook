@@ -1,5 +1,9 @@
 
+# Description 
+
 When the beam is on the synchro-loop, it is still naturally centred in the machine, even with the presence of hysteresis (under specific circumstances). This comes with a change in energy which influences the tune, even without the action of the radial loop.
+
+# Mechanism
 
 The mechanism works like this:
 
