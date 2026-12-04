@@ -14,6 +14,21 @@ When an electric current is run through a magnetic coil, a magnetic field is gen
 
 Unfortunately, reality is not so simple. In fact, generating a field actually changes the internal state of the magnet in an unpredictable way, which means that the next time the same current is applied the field will be subtly different. The magnet field is therefore not only dependent on the presently-applied current, but also any previously-generated field; in other words, the magnet field is influenced by its earlier values (its 'history'). This 'history dependence' is called 'magnetic hysteresis' or just 'hysteresis'.
 
+# Useful Pages
+
+WP4 Achievements for LS3: [[JAPW 2026]]
+Useful variables for NXCALS etc: [[Useful Variables]]
+Basics of beam physics: [[Beam Physics - General Concepts]]
+Fact files on [[SFTPRO]] and [[SHiP]] cycles
+Basics of hysteresis: [[Hysteresis - Basics]]
+Information about the synchro-loop and radial-loop: [[Control Loops]]
+Some important MDs:
+	- [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+	- [[15-07-2026 MD - Drift Corrector with Dwane]]
+	- [[13-08-2026 MD - Tune Drifts]]
+	- [[20-08-26 MD - Radial Loop Tune Drifts]]
+
+
 ****
 
 [Github](https://github.com/bdh-cern/hysteresis-notebook)

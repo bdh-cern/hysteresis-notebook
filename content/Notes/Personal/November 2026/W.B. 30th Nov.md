@@ -42,6 +42,28 @@ Done:
 # Thurs 3rd
 
 Carry-forward:
-- [ ] Check on sims
-- [ ] Finish the B-train hystory slides
+- [x] Check on sims
+- [x] Finish the B-train hystory slides
 - [ ] Run sims showing RL action all the way to FT. Extend further into FT to show centring
+
+Done:
+- Comparison of ideal, hysteretic, compensated cycles [[XSuite - Comparison of Ideal, Hysteric and Compensated cycles|here]].
+- Meeting was cancelled, but still had the pre-meeting. I will have to polish the slides and add them to the indico
+- Did some more analysis of the [[Noise Observations|LHC injection noise]]. Main subject of interest now are the two RF feedback loops (see [[Beam-Loading of RF Cavities]]). Look for cycles which save different settings for these and see if e.g. a certain setting causes the noise.
+- Quickly studied the 'inflection point' at which the hysteretic field appears.
+![[Pasted image 20261203175816.png]]
+
+# Fri 4th
+
+Carry-forward:
+- [ ] Write up the initial studies of the inflection point
+- [ ] Finish slides and upload to indico
+- [ ] Study some Kaltenbacher
+
+
+
+# Next Week
+
+Carry-forward:
+- [ ] Keep analysing the noise and try to find the origin of the drift
+- [ ] Work out why hysteresis is suddenly applied at 15000G 

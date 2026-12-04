@@ -8,7 +8,7 @@
 - 3 BPs long
 - 26 GeV / 0.1166 T / 301.1886 A at dipole flat-top 
 - Quads also have a plateau
-- Nothing on octs
-- Not sure about sextupole but probably nothing either
+- Nothing on octopoles
+- Not sure about sextupoles but probably nothing either
 
 ![[Pasted image 20260901120413.png]]

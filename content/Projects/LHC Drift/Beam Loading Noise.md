@@ -1,7 +1,7 @@
 
 Project: [[Noise Observations]]
 
-The RF has various feedback-control mechanism which keep it functioning normally. These control loops nay be compensating for 'beam loading', which is when the passing beam induces a field in the RF cavity.
+The RF has various feedback-control mechanism which keep it functioning normally. These control loops nay be compensating for '[[Beam-Loading of RF Cavities|beam-loading]]', which is when the passing beam induces a field in the RF cavity.
 
 This would be an obvious mechanism to cause the LHC drift as it is something that is expected to change around injection without any visible timing signal.
 
