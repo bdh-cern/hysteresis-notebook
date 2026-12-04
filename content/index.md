@@ -16,13 +16,13 @@ Unfortunately, reality is not so simple. In fact, generating a field actually ch
 
 # Useful Pages
 
-WP4 Achievements for LS3: [[JAPW 2026]]
-Useful variables for NXCALS etc: [[Useful Variables]]
-Basics of beam physics: [[Beam Physics - General Concepts]]
-Fact files on [[SFTPRO]] and [[SHiP]] cycles
-Basics of hysteresis: [[Hysteresis - Basics]]
-Information about the synchro-loop and radial-loop: [[Control Loops]]
-Some important MDs:
+- WP4 Achievements for LS3: [[JAPW 2026]]
+- Useful variables for NXCALS etc: [[Useful Variables]]
+- Basics of beam physics: [[Beam Physics - General Concepts]]
+- Fact files on [[SFTPRO]] and [[SHiP]] cycles
+- Basics of hysteresis: [[Hysteresis - Basics]]
+- Information about the synchro-loop and radial-loop: [[Control Loops]]
+- Some important MDs:
 	- [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
 	- [[15-07-2026 MD - Drift Corrector with Dwane]]
 	- [[13-08-2026 MD - Tune Drifts]]
@@ -32,10 +32,3 @@ Some important MDs:
 ****
 
 [Github](https://github.com/bdh-cern/hysteresis-notebook)
-
-
-# Links
-
-![[index_base.base]]
-
-
