@@ -16,7 +16,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-GB",
-    baseUrl: "quartz.jzhao.xyz",
+    baseUrl: "bdh-cern.github.io/hysteresis-notebook",
     ignorePatterns: ["private", "templates", ".obsidian", "Notes"],
     defaultDateType: "modified",
     theme: {

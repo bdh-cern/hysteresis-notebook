@@ -67,7 +67,7 @@ export default {
     },
     error: {
       title: "Not Found",
-      notFound: "Either this page is private or doesn't exist.",
+      notFound: "This page was not found! I may have renamed or moved it, or it may be part of the private section of the website. If you're looking for an MD, you should be able to find it under the MDs directory in the left side-bar. Otherwise, feel free to email me at my CERN address.",
       home: "Return to Homepage",
     },
     folderContent: {

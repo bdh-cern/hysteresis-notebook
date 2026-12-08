@@ -6,4 +6,14 @@ This plot was made by simply subtracting the B-train signals of two cycles on ei
 
 ![[Pasted image 20261203172007.png|908]]
 
-Open question: is there something about 15e3 G which causes the hysteretic field to come in there? Is this consistent?
+
+
+# Inflection Points
+
+- [ ] Does the inflection point at which the hysteretic field ramps up provide a useful signal for predicting the final hysteretic field? (open)
+
+When I look at a typical SC change, the inflection happens around the same field every time, with a slight downwards trend from the period of highest hysteresis:
+
+![[Pasted image 20261208152734.png|456]]
+
+The criterion for an inflection point was chosen by Claude as the cycle which, when at the centre of a rolling window of some length, the spread of the hysteretic field in the window exceeds $5\sigma$ of the definitely-flat bit (from memory). Maybe this is an unstable way of selecting it as I don't expect that it is really varying over 100s of Gauss.

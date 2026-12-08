@@ -51,8 +51,7 @@ Done:
 - Comparison of ideal, hysteretic, compensated cycles [[XSuite - Comparison of Ideal, Hysteric and Compensated cycles|here]].
 - Meeting was cancelled, but still had the pre-meeting. I will have to polish the slides and add them to the indico
 - Did some more analysis of the [[Noise Observations|LHC injection noise]]. Main subject of interest now are the two RF feedback loops (see [[Beam-Loading of RF Cavities]]). Look for cycles which save different settings for these and see if e.g. a certain setting causes the noise.
-- Quickly studied the 'inflection point' at which the hysteretic field appears.
-![[Pasted image 20261203175816.png]]
+- Quickly studied the 'inflection point' at which the hysteretic field appears. [[Hysteresis over a Cycle#Inflection Point|Results]].
 
 # Fri 4th
 

@@ -28,6 +28,23 @@ Unfortunately, reality is not so simple. In fact, generating a field actually ch
 	- [[13-08-2026 MD -  Radial Loop Tune Drifts]]
 	- [[20-08-26 MD - Synchro-Loop Studies]]
 
+# Current Open Questions
+
+(This is a dynamic list based on the Tasks plugin.)
+
+```tasks
+preset open_question
+show backlinks
+not done
+```
+
+```tasks
+preset open_question
+show backlinks
+done
+```
+
+
 
 ****
 

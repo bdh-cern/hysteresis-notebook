@@ -24,5 +24,8 @@ due before tomorrow
 
 Done:
 - Gave the MD days presentation and sent it around MMM
-- Received [[Francesco's Synchro-Loop Email]]
+- Received [[Francesco's Synchro-Loop Orbits Email]]
 	- Checked the numbers and they all look good
+	- Responded with my explanation
+- Writing up inflection point studies at [[Hysteresis over a Cycle#Inflection Point]]
+

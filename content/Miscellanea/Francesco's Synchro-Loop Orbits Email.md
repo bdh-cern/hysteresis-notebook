@@ -30,3 +30,25 @@ Francesco
 After compensation, the field is off by about 0.01 G which results in an orbit offset of 13e-6m.  
 
 In the uncompensated case, the fractional field difference is about 1x10-4, which would cause an orbit offset of 0.25mm. So the compensator is undoing 94.8% of the orbit difference that the hysteresis causes. 
+
+# Response
+
+cc: Alex Huschauer;Kevin Shing Bruce Li
+
+Hi Francesco,
+
+  
+
+This all looks good and makes sense to me. I also realise now that we were talking about two different things this morning (or the same thing from a different starting-point).
+
+Recently I have been looking at the ramp in Xsuite and trying to work out if the synchro-loop can keep the beam centred after transition. I was concerned that if we switched to the SL earlier than the flat-top, then the beam may be lost during the ramp.  However, it turns out the SL constitutes a natural orbit control-loop based on what I was talking about with the RF and the time-of-return (proper explanation here: [[Synchro-Loop Centring]].
+
+Long story short, if the SL is on, the beam will be restrained to a certain orbit based on the integrated field seen by the particles. If the field is perfect, then the beam will be properly centred at x=0  (and e.g. won't drift away during the ramp). Obviously in our case the compensation isn't perfect, which results in this 13e-6 m offset that you see. So this was my miscommunication when I said 'the orbit doesn't change' --- I meant that the orbit will not change before/after an SC change if you run on the synchro-loop and fully compensate the dipoles, due to this centring effect.
+
+  
+
+Best,
+
+  
+
+Brendan
