@@ -1,5 +1,6 @@
 
 Last week : [[W.B. 23rd Nov]]
+Next week: [[W.B. 7th December]]
 
 # Mon 30th
 
@@ -57,13 +58,6 @@ Done:
 
 Carry-forward:
 - [ ] Write up the initial studies of the inflection point
-- [ ] Finish slides and upload to indico
+- [x] Finish slides and upload to indico
 - [ ] Study some Kaltenbacher
 
-
-
-# Next Week
-
-Carry-forward:
-- [ ] Keep analysing the noise and try to find the origin of the drift
-- [ ] Work out why hysteresis is suddenly applied at 15000G 

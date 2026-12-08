@@ -1,4 +1,4 @@
-Continued in [[20-08-26 MD - Radial Loop Tune Drifts]].
+Continued in [[20-08-26 MD - Synchro-Loop Studies]].
 # Motivation
 
 The purpose of this MD was to investigate the change in tune which occurs when switching between an SFT-like and LHC-like supercycle, and vice-versa.

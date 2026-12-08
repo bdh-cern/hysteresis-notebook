@@ -1,6 +1,6 @@
 [[Hysteresis in Functional Materials, Kaltenbacher & Pechstein, 2026]] (HiFM) describes the play operator $P_r$ in its opening pages.
 
-Imagine a paper coffee cup and a stirrer, perhaps similar to those dispensed by the coffee machine on the first floor of building 865 of the Prevessin site of CERN. The cup can be moved by placing the stirrer inside the cup and moving it left and right. The cup will only move when the stirrer pressed against the walls.
+Imagine a paper coffee cup and a stirrer. The cup can be moved by placing the stirrer inside the cup and moving it left and right. The cup will only move when the stirrer pressed against the walls.
 
 This cup-stirrer system is hysteretic, because its position of the cup at any time (the output) is not just dependent on the present position of the stirrer (the input), but its past positions (the history). As an example, if the stirrer is moved 10cm to the right, the cup position afterwards will be dependent on the position of the stirrer inside the cup before.
 

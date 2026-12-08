@@ -5,7 +5,7 @@ The main repo for the hysteresis sims is currently [sloex-hysteresis](https://gi
 
 I've set up a scheme to simulate the ramping of SFTPRO1, using the radial loop around transition but switching to the synchro-loop shortly after (about 1950ms CT).
 
-Bear in mind that during [[20-08-26 MD - Radial Loop Tune Drifts]] we switched to the synchro-loop at 4460ms CT. This is at the start of the FT beam-process. On SFTPRO, debunching would have started here, but we used SHiP, which didn't have this.
+Bear in mind that during [[20-08-26 MD - Synchro-Loop Studies]] we switched to the synchro-loop at 4460ms CT. This is at the start of the FT beam-process. On SFTPRO, debunching would have started here, but we used SHiP, which didn't have this.
 
 # Simulating Loops
 

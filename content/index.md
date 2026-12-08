@@ -23,10 +23,10 @@ Unfortunately, reality is not so simple. In fact, generating a field actually ch
 - Basics of hysteresis: [[Hysteresis - Basics]]
 - Information about the synchro-loop and radial-loop: [[Control Loops]]
 - Some important MDs:
-	- [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+	- [[06-05-26 MD - Big Hysteresis MD]]
 	- [[15-07-2026 MD - Drift Corrector with Dwane]]
-	- [[13-08-2026 MD - Tune Drifts]]
-	- [[20-08-26 MD - Radial Loop Tune Drifts]]
+	- [[13-08-2026 MD -  Radial Loop Tune Drifts]]
+	- [[20-08-26 MD - Synchro-Loop Studies]]
 
 
 ****

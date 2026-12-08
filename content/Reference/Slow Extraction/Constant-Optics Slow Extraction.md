@@ -1,3 +1,7 @@
+---
+aliases:
+  - COSE
+---
 
 COSE (Constant-Optics Slow Extraction) is a method of performing the slow extraction of the SPS beam by keeping the optical strengths constant and instead performing a momentum sweep to push particles into the 2/3 integer tune resonance.
 

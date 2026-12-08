@@ -12,7 +12,7 @@
 # Switching Loops
 
 - Previously, MD5 had the radial loop on from the start of the ramp to the end of the cycle
-- I wanted to turn this off, because I suspect the radial loop is coupling the tune to the dipole hysteresis by way of the chromaticity (see [[13-08-2026 MD - Tune Drifts]]).
+- I wanted to turn this off, because I suspect the radial loop is coupling the tune to the dipole hysteresis by way of the chromaticity (see [[13-08-2026 MD -  Radial Loop Tune Drifts]]).
 - Arthur Spierer helped to switch the synchro-loop on at flat-top.
 - These are the timings (RF APP ALL 0.23.2 -> Modules -> Add Timing -> Timing tab): ![[Pasted image 20260820165031.png]]
 - Seeing as we enabled the synchro-loop right at the start of the FT, I can't measure both the compensated and uncompensated scenarios in the same cycle anymore, because if I ramp BHYS there isn't any section of the FT with the synchro-loop on, the kick on, and no BHYS
@@ -106,7 +106,7 @@ This plot was generated with the following parameters:
 
 The orbit is probably better judged from the radial loop chart.
 
-By comparing to other MDs in this series (see [[Radial Loop Effects]]), in which the comp/uncomp orbits are more similar. one could argue that using the synchro-loop allows the orbit to drift further over the course of the flat-top.
+By comparing to other MDs in this series (see [[Comparing MDs - Radial Loop Effects]]), in which the comp/uncomp orbits are more similar. one could argue that using the synchro-loop allows the orbit to drift further over the course of the flat-top.
 
 ![[Pasted image 20261102151536.png]]
 

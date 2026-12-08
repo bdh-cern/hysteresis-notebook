@@ -1,4 +1,4 @@
-- Want a lab experiment to test if the slow drift ([[29-05-26 - Temperature Considerations]], [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]) is a product of the eddy currents, as suggested to Alex and Alberto in [[21-05-26 - Weekly]].
+- Want a lab experiment to test if the slow drift ([[29-05-26 - Temperature Considerations]], [[06-05-26 MD - Big Hysteresis MD]]) is a product of the eddy currents, as suggested to Alex and Alberto in [[21-05-26 - Weekly]].
 - General plan would be:
 	- ~10x LHC filling SCs to establish history
 	- ~40x pure SFT SCs to observe the decay

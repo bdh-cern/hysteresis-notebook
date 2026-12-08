@@ -1,5 +1,3 @@
-Redoing this in [[]]
-
 | Date       | 1st December 2025 |
 | ---------- | ----------------- |
 | Start time | 15:00 + 02:00     |

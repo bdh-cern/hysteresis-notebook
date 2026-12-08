@@ -10,7 +10,7 @@ The studies were a success and I presented the results in this presentation.
 
 # June 2026
 
-This was primarily about the [[06-05-26 MD - Magnetic Calibration, Flat-top Studies|6th May MD]] in which 1.) MMM investigated the relationship between the local field of the NMR and the integral field from the B-train flux coils (only glossed here) and 2.) I studied the effect of dipole hysteresis on the [[Effective Spill Length]] and steering of the slow-extracted beam.
+This was primarily about the [[06-05-26 MD - Big Hysteresis MD|6th May MD]] in which 1.) MMM investigated the relationship between the local field of the NMR and the integral field from the B-train flux coils (only glossed here) and 2.) I studied the effect of dipole hysteresis on the [[Effective Spill Length]] and steering of the slow-extracted beam.
 
 We came to some conclusions here that did not subsequently hold, e.g. that we could fix the whole system with only a dipole correction (this is in fact possible, but only after new techniques using the [[Control Loops|Synchro Loop]]).
 

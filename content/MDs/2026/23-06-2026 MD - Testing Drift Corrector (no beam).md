@@ -3,7 +3,7 @@ See also:
 - [[Slow Hysteresis Drift]] 
 - [[17-06-26 - Drift Fitting]]
 - [[16-06-26 - Planning drift test]]
-- [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+- [[06-05-26 MD - Big Hysteresis MD]]
 
 ****
 

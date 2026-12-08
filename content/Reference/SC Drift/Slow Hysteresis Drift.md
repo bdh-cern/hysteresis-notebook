@@ -1,6 +1,6 @@
 - Field change when moving between SFT physics -> LHC filling is instant
 - When changing from LHC filling -> SFT physics there is a triple exponential decay
-- Investigated this in [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+- Investigated this in [[06-05-26 MD - Big Hysteresis MD]]
 - Fixing it with [[Reference/SC Drift/Drift Corrector]]
 
 ![[Pasted image 20260624111537.png]]

@@ -1,7 +1,7 @@
 
 # Description 
 
-When the beam is on the synchro-loop, it is still naturally centred in the machine, even with the presence of hysteresis (under specific circumstances). This comes with a change in energy which influences the tune, even without the action of the radial loop.
+When the beam is on the synchro-loop, it is restrained to an orbit set by the integrated dipole field over the machine. This comes with a change in energy which influences the tune, even without the action of the radial loop.
 
 # Mechanism
 
@@ -13,7 +13,7 @@ The mechanism works like this:
 4. Because the bunch has arrived late, its energy decreases[^1].
 5. Because the energy decreases, the path length decreases.
 
-**Result:** the energy of the beam has changed so that the beam is centred for our hysteric dipole field. We are on-energy for the dipole field. However, we will be off-energy for the other magnets, such as the quadrupole. The tune thus changes due to chromaticity.
+**Result:** the energy of the beam has changed so that the beam is centred for our hysteretic dipole field. We are on-energy for the dipole field. However, we will be off-energy for the other magnets, such as the quadrupole. The tune thus changes due to chromaticity.
 
 The time-scale of the synchro-loop centring depends on magnitude of the slip factor $\eta$, as the effect relies on the change of the frequency of revolution (and thus the RF phase offset) with momentum. If the synchro-loop were hypothetically on at transition, it would have no effect on the orbit, because $\eta=0$, meaning that off-momentum particles would not change their phase wrt the RF, thus not have their energy adjusted, and thus not come back on-momentum.
 

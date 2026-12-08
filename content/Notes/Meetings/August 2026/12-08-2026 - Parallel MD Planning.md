@@ -12,4 +12,4 @@
 - Look up radial loop and synchroloop
 	- Which has the lesser effect on tune (via chromaticity)
 
-MD executed: [[13-08-2026 MD - Tune Drifts]]
+MD executed: [[13-08-2026 MD -  Radial Loop Tune Drifts]]

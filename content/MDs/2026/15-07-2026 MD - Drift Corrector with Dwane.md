@@ -32,7 +32,7 @@
 - Moved back to SFT. The compensator fixed the drift
 	- There was still a loss alarm, although usually this happens several times after SC change, and this time it only happened once.
 - I observed that the effSpillLength drifted and sharing error improved and held steady
-	- This is the contrary of in [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]. There, in the static case of the LHC SC, we saw that the dipole correction fixed the spill length properly but not the sharing factor.
+	- This is the contrary of in [[06-05-26 MD - Big Hysteresis MD]]. There, in the static case of the LHC SC, we saw that the dipole correction fixed the spill length properly but not the sharing factor.
 - When we tried with SFT->LHC in the MD, the effSpillLength was fixed and the sharing error was still off
 - When we look at a normal LHC->SFT change, both factors drift
 - Weird note: sharing error increased when they switched to longer flat-bottom (HIRADMAT1 -> HIRADMAT2)

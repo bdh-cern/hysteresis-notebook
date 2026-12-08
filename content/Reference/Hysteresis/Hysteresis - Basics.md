@@ -14,7 +14,7 @@ Traditional wisdom claims predicts some static hysteresis on the SFTPRO1 injecti
 
 ![[Pasted image 20260918162940.png]]
 
-This must be caused by a difference in noise when adding in the LHC cycle, which matches experience from [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]. 
+This must be caused by a difference in noise when adding in the LHC cycle, which matches experience from [[06-05-26 MD - Big Hysteresis MD]]. 
 
 Looking at a wider slice, the injection plateau eddies don't seem to vary much either. Only the pilot cycle (with many ZEROs before the next MD1-SFTPRO1) has a really difference. Will have to check this over other SC changes.
 

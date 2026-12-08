@@ -41,7 +41,7 @@ Done:
 	- Got some action items:
 		- Make a 3D FEM I->B model of the SPS dipoles (arose from discussion about NMR skipping)
 		- Do a proper orbit analysis from BPMALPs data, by hand (use only BPMs from arcs)
-		- Check LSA to see if we influenced the ramp during [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+		- Check LSA to see if we influenced the ramp during [[06-05-26 MD - Big Hysteresis MD]]
 	- Discussed IPAC, CAS27
 
 # Friday 20th
@@ -55,7 +55,7 @@ Other tasks:
 
 Done:
 
-- Checked LSA to see how the trims were applied on [[06-05-26 MD - Magnetic Calibration, Flat-top Studies|6th May]]. Indeed, the adjustments touched the ramp, seemingly all of it.
+- Checked LSA to see how the trims were applied on [[06-05-26 MD - Big Hysteresis MD|6th May]]. Indeed, the adjustments touched the ramp, seemingly all of it.
 	- Transition happens so early here that it shouldn't be an issue at all. 
 		- Spill quality was maintained. Transmission was very very slightly worse (0.003%) but this could easily be because of other hysteresis.
 		- Therefore we could turn the [[Control Loops|Radial Loop]] off at 2000ms.

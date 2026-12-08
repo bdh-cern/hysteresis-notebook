@@ -1,5 +1,5 @@
 See also:
-[[06-05-26 MD - Magnetic Calibration, Flat-top Studies]]
+[[06-05-26 MD - Big Hysteresis MD]]
 [[23-06-2026 MD - Testing Drift Corrector (no beam)]]
 [[Slow Hysteresis Drift]]
 [[Dodgy Drifts]]
@@ -46,7 +46,7 @@ BHYS is in the LSA hierarchy such that it and SPSBEAM/B are summed before being 
 
 ![[Pasted image 20260709164805.png]]
 
-The incorporation rules for BHYS are such that it is linearly ramped from the start of the flat-top to the incorporation point and constant thereafter. This approach was chosen because of concerns over disturbing the ramp (specifically transition). Since the converters can't ramp too quickly, I am using an incorporation point at 5000ms, about half a second after the start of the flat-top. It's possible that this could cause issues. In [[06-05-26 MD - Magnetic Calibration, Flat-top Studies]], we just raised SPSBEAM/B by a flat amount and had no issues with the ramp (despite it presumably being altered by this sort of trim) so maybe we can relax this constraint if needed.
+The incorporation rules for BHYS are such that it is linearly ramped from the start of the flat-top to the incorporation point and constant thereafter. This approach was chosen because of concerns over disturbing the ramp (specifically transition). Since the converters can't ramp too quickly, I am using an incorporation point at 5000ms, about half a second after the start of the flat-top. It's possible that this could cause issues. In [[06-05-26 MD - Big Hysteresis MD]], we just raised SPSBEAM/B by a flat amount and had no issues with the ramp (despite it presumably being altered by this sort of trim) so maybe we can relax this constraint if needed.
 
 # Naive Approach
 
